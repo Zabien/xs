@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/digital-garden/introduction/"}
+{"dg-publish":true,"permalink":"/digital-garden/introduction/","dg-note-properties":{}}
 ---
 
 
